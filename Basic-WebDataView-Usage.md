@@ -1,3 +1,5 @@
+To start using the extension, first click on the Chrome extension button ![](https://github.com/forward-uiuc/Web-Data-View/blob/integration-for-0.2.1/ng-dashboard/assets/logo/logo_color_19.png). A widget should appear in the top-right corner.
+
 ### Selecting columns
 
 1. Click on one of the data that we want to select (e.g. product title).
