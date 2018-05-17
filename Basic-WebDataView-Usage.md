@@ -1,7 +1,7 @@
 ### Selecting columns
 
 1. Click on one of the data that we want to select (e.g. product title).
-2. Click on the dropdown button to select filtering options(Link to the filtering options referrence).
+2. Click on the dropdown button to select [[filter options]].
 3. Check the filtering options. All data with the same filtering attributes should be selected. This will be a column of our data table.
 4. Now, the widget in the top-right corner should contain one label. Each label represents a column in our table.
 5. Click on the label to rename or delete a label. Then click Closed.
