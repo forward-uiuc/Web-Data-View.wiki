@@ -2,9 +2,9 @@
 
 Select elements with the same HTML Attributes, including:
 
-- class name
-- id
-- tag name
+- Class name
+- Id
+- Tag name
 
 ### Filter by CSS Properties
 
