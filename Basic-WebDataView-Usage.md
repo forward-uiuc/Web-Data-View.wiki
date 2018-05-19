@@ -12,7 +12,7 @@ To start using the extension, first click on the Chrome extension button ![](htt
 
    ![](./Images/BasicUsage-dropdown.png)
 
-3. Check the filtering options. All data with the same filtering attributes should be selected. This will be a column of our data table.
+3. Check the filter options. All data with the same filtering attributes should be selected. This will be a column of our data table.
 
    ![](./Images/BasicUsage-options.png)
 
