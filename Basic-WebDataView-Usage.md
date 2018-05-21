@@ -4,15 +4,15 @@ To start using the extension, first click on the Chrome extension button ![](htt
 
 ### Selecting Columns
 
-1. Click on one of the data that we want to select (e.g. product title).
+1. Click on one of the element that we want to select (e.g. product title).
 
    ![](./Images/BasicUsage-select1.png)
 
-2. Click on the dropdown button to select [[filter options]].
+2. Click on the dropdown button to choose [[filter options]].
 
    ![](./Images/BasicUsage-dropdown.png)
 
-3. Check the filter options. All data with the same filtering attributes should be selected. This will be a column of our data table.
+3. Check the filter options. All data having the same filtering attributes will be selected. This will be a column of our data table.
 
    ![](./Images/BasicUsage-options.png)
 
