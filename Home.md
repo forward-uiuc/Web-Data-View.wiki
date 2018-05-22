@@ -1,1 +1,1 @@
-Welcome to the Web-Data-View wiki!
+Check our [[User guide]]
