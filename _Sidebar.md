@@ -1,4 +1,3 @@
-### [[Home]]
 ### [[User Guide]]
 1. [[Setup Instructions]]
 2. [[Basic WebDataView Usage]]
